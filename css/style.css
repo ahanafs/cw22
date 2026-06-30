@@ -1,0 +1,59 @@
+    /* all common css Start */
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        outline: 0;
+    }
+    
+    ul,
+    ol {
+        list-style-type: none;
+    }
+    
+    a,
+    a:hover {
+        text-decoration: none;
+        display: inline-block;
+    }
+    
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p {
+        margin: 0;
+        padding: 0;
+        line-height: 0.8;
+    }
+    /* all common css End */
+    /* header section style start */
+    
+    .container-fluid {
+        background: red;
+    }
+    
+    .homez {
+        width: 140px;
+        height: 45px;
+        color: #181A20;
+        padding: 16px 790px 16px 15px
+    }
+    
+    .loginflex {
+        display: flex;
+    }
+    /* header section style end */
+    /* header section style start */
+    /* header section style end */
+    /* header section style start */
+    /* header section style end */
+    /* header section style start */
+    /* header section style end */
+    /* header section style start */
+    /* header section style end */
+    /* header section style start */
+    /* header section style end */
